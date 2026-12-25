@@ -15,6 +15,11 @@ based on client profile data.
 - Python 3.11
 - Anthropic Claude API (claude-sonnet-4-6)
 
+## Claude's two roles
+
+- **In the application:** the script calls the Claude API each time it runs. The API generates the brief and the follow-up questions.
+- **In development:** I built this with Claude as a coding assistant, which helped write the Python code.
+
 ## Setup
 
 1. Clone the repo
